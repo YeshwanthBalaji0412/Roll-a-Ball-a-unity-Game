@@ -1,0 +1,56 @@
+Game Name: Roll a Ball in Unity
+CSYE7270 – Building Virtual Environments
+Student Name: Yeshwanth Balaji 
+NUID : 002378751
+
+--------------------
+LICENSE INFORMATION:
+--------------------
+
+This project is licensed under the MIT License.
+The MIT License allows others to use, modify, and distribute this software, provided that proper credit is given to the original author. All original code written for this project belongs to the student listed above.
+
+--------------
+ORIGINAL CODE:
+--------------
+
+The following components were fully implemented independently:
+- Player movement logic using Rigidbody
+- Collision detection and score tracking
+- Win condition logic
+- Loss condition logic
+- Power-up behavior
+- Enemy interaction logic
+- UI updates using TextMeshPro
+- Scene design and object placement
+
+All gameplay mechanics and scripts were written independently. AI tools such as ChatGPT and Gemini AI were used for debugging, logic clarification, and documentation support.
+
+--------------------------------
+REFERENCED / BORROWED RESOURCES:
+--------------------------------
+
+The following resources were used for learning and reference
+purposes:
+
+-   Unity Official Documentation to check on the components to use (https://docs.unity3d.com/)
+-   Unity tutorial for basic movement and physics concepts (https://youtu.be/RFlh8pTf4DU?si=Cox-llkCM5I4q3Zu)
+-   TextMeshPro documentation and Unity learn tutorial (https://learn.unity.com/project/roll-a-ball)
+-   ChatGPT and Gemini AI (used for debugging, explanations and conceptual clarification as well used for documentation)
+
+No external source code was copied without understanding or modification. 
+
+-----------------------------
+GAME RESOURCES FOR REFERENCE:
+-----------------------------
+
+Github Repo : https://github.com/YeshwanthBalaji0412/Roll-a-Ball-a-unity-Game.git
+Youtube Link : https://youtu.be/V_zQuKQzJ_s?si=Up1hA9o1Yy_nClTt
+
+------------
+DECLARATION:
+------------
+
+I confirm that this submission is my original work. All references and external resources used during development have been properly acknowledged above.
+
+
